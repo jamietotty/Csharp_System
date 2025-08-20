@@ -30,6 +30,17 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CV_Input_Form));
             this.dtpDateIssued = new System.Windows.Forms.Panel();
+            this.listViewWorkExperience = new System.Windows.Forms.ListView();
+            this.txtJobDescription = new System.Windows.Forms.TextBox();
+            this.txtJobTitle = new System.Windows.Forms.TextBox();
+            this.txtCompanyName = new System.Windows.Forms.TextBox();
+            this.btnAddWorkEx = new System.Windows.Forms.Button();
+            this.dtpDateIssue = new System.Windows.Forms.DateTimePicker();
+            this.listViewCertifications = new System.Windows.Forms.ListView();
+            this.btnAddCertification = new System.Windows.Forms.Button();
+            this.txtIssuingOrg = new System.Windows.Forms.TextBox();
+            this.txtDescription = new System.Windows.Forms.TextBox();
+            this.txtCertificateName = new System.Windows.Forms.TextBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.contactinfo_tb = new System.Windows.Forms.TextBox();
             this.contactinfo_lbl = new System.Windows.Forms.Label();
@@ -97,17 +108,6 @@
             this.back_btn = new System.Windows.Forms.Button();
             this.generate_btn = new System.Windows.Forms.Button();
             this.title = new System.Windows.Forms.Label();
-            this.txtCertificateName = new System.Windows.Forms.TextBox();
-            this.txtDescription = new System.Windows.Forms.TextBox();
-            this.txtIssuingOrg = new System.Windows.Forms.TextBox();
-            this.btnAddCertification = new System.Windows.Forms.Button();
-            this.listViewCertifications = new System.Windows.Forms.ListView();
-            this.dtpDateIssue = new System.Windows.Forms.DateTimePicker();
-            this.btnAddWorkEx = new System.Windows.Forms.Button();
-            this.txtCompanyName = new System.Windows.Forms.TextBox();
-            this.txtJobTitle = new System.Windows.Forms.TextBox();
-            this.txtJobDescription = new System.Windows.Forms.TextBox();
-            this.listViewWorkExperience = new System.Windows.Forms.ListView();
             this.dtpDateIssued.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -203,6 +203,138 @@
             this.dtpDateIssued.Size = new System.Drawing.Size(1071, 698);
             this.dtpDateIssued.TabIndex = 0;
             this.dtpDateIssued.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
+            // 
+            // listViewWorkExperience
+            // 
+            this.listViewWorkExperience.FullRowSelect = true;
+            this.listViewWorkExperience.GridLines = true;
+            this.listViewWorkExperience.HideSelection = false;
+            this.listViewWorkExperience.Location = new System.Drawing.Point(555, 1396);
+            this.listViewWorkExperience.Name = "listViewWorkExperience";
+            this.listViewWorkExperience.Size = new System.Drawing.Size(415, 294);
+            this.listViewWorkExperience.TabIndex = 89;
+            this.listViewWorkExperience.UseCompatibleStateImageBehavior = false;
+            this.listViewWorkExperience.View = System.Windows.Forms.View.Details;
+            this.listViewWorkExperience.SelectedIndexChanged += new System.EventHandler(this.listViewWorkExperience_SelectedIndexChanged);
+            // 
+            // txtJobDescription
+            // 
+            this.txtJobDescription.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.txtJobDescription.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtJobDescription.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtJobDescription.Location = new System.Drawing.Point(50, 1552);
+            this.txtJobDescription.Multiline = true;
+            this.txtJobDescription.Name = "txtJobDescription";
+            this.txtJobDescription.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtJobDescription.Size = new System.Drawing.Size(441, 138);
+            this.txtJobDescription.TabIndex = 88;
+            this.txtJobDescription.TextChanged += new System.EventHandler(this.txtJobDescription_TextChanged);
+            // 
+            // txtJobTitle
+            // 
+            this.txtJobTitle.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.txtJobTitle.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtJobTitle.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtJobTitle.Location = new System.Drawing.Point(49, 1472);
+            this.txtJobTitle.Multiline = true;
+            this.txtJobTitle.Name = "txtJobTitle";
+            this.txtJobTitle.Size = new System.Drawing.Size(442, 33);
+            this.txtJobTitle.TabIndex = 87;
+            this.txtJobTitle.TextChanged += new System.EventHandler(this.txtJobTitle_TextChanged);
+            // 
+            // txtCompanyName
+            // 
+            this.txtCompanyName.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.txtCompanyName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtCompanyName.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtCompanyName.Location = new System.Drawing.Point(49, 1396);
+            this.txtCompanyName.Multiline = true;
+            this.txtCompanyName.Name = "txtCompanyName";
+            this.txtCompanyName.Size = new System.Drawing.Size(442, 33);
+            this.txtCompanyName.TabIndex = 86;
+            this.txtCompanyName.TextChanged += new System.EventHandler(this.txtCompanyName_TextChanged);
+            // 
+            // btnAddWorkEx
+            // 
+            this.btnAddWorkEx.BackColor = System.Drawing.Color.Gainsboro;
+            this.btnAddWorkEx.Font = new System.Drawing.Font("Lucida Sans Typewriter", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAddWorkEx.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btnAddWorkEx.Location = new System.Drawing.Point(393, 1696);
+            this.btnAddWorkEx.Name = "btnAddWorkEx";
+            this.btnAddWorkEx.Size = new System.Drawing.Size(113, 33);
+            this.btnAddWorkEx.TabIndex = 85;
+            this.btnAddWorkEx.Text = "Add More";
+            this.btnAddWorkEx.UseVisualStyleBackColor = false;
+            this.btnAddWorkEx.Click += new System.EventHandler(this.btnAddWorkEx_Click);
+            // 
+            // dtpDateIssue
+            // 
+            this.dtpDateIssue.Location = new System.Drawing.Point(45, 1259);
+            this.dtpDateIssue.Name = "dtpDateIssue";
+            this.dtpDateIssue.Size = new System.Drawing.Size(200, 22);
+            this.dtpDateIssue.TabIndex = 84;
+            // 
+            // listViewCertifications
+            // 
+            this.listViewCertifications.FullRowSelect = true;
+            this.listViewCertifications.GridLines = true;
+            this.listViewCertifications.HideSelection = false;
+            this.listViewCertifications.Location = new System.Drawing.Point(555, 1017);
+            this.listViewCertifications.Name = "listViewCertifications";
+            this.listViewCertifications.Size = new System.Drawing.Size(415, 264);
+            this.listViewCertifications.TabIndex = 83;
+            this.listViewCertifications.UseCompatibleStateImageBehavior = false;
+            this.listViewCertifications.View = System.Windows.Forms.View.Details;
+            // 
+            // btnAddCertification
+            // 
+            this.btnAddCertification.BackColor = System.Drawing.Color.Gainsboro;
+            this.btnAddCertification.Font = new System.Drawing.Font("Lucida Sans Typewriter", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAddCertification.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btnAddCertification.Location = new System.Drawing.Point(393, 1255);
+            this.btnAddCertification.Name = "btnAddCertification";
+            this.btnAddCertification.Size = new System.Drawing.Size(113, 33);
+            this.btnAddCertification.TabIndex = 81;
+            this.btnAddCertification.Text = "Add More";
+            this.btnAddCertification.UseVisualStyleBackColor = false;
+            this.btnAddCertification.Click += new System.EventHandler(this.btnAddCertification_Click);
+            // 
+            // txtIssuingOrg
+            // 
+            this.txtIssuingOrg.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.txtIssuingOrg.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtIssuingOrg.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtIssuingOrg.Location = new System.Drawing.Point(45, 1184);
+            this.txtIssuingOrg.Multiline = true;
+            this.txtIssuingOrg.Name = "txtIssuingOrg";
+            this.txtIssuingOrg.Size = new System.Drawing.Size(461, 33);
+            this.txtIssuingOrg.TabIndex = 79;
+            this.txtIssuingOrg.TextChanged += new System.EventHandler(this.txtIssuingOrg_TextChanged);
+            // 
+            // txtDescription
+            // 
+            this.txtDescription.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.txtDescription.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtDescription.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDescription.Location = new System.Drawing.Point(45, 1109);
+            this.txtDescription.Multiline = true;
+            this.txtDescription.Name = "txtDescription";
+            this.txtDescription.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtDescription.Size = new System.Drawing.Size(483, 34);
+            this.txtDescription.TabIndex = 78;
+            this.txtDescription.TextChanged += new System.EventHandler(this.txtDescription_TextChanged);
+            // 
+            // txtCertificateName
+            // 
+            this.txtCertificateName.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.txtCertificateName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtCertificateName.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtCertificateName.Location = new System.Drawing.Point(45, 1039);
+            this.txtCertificateName.Multiline = true;
+            this.txtCertificateName.Name = "txtCertificateName";
+            this.txtCertificateName.Size = new System.Drawing.Size(461, 33);
+            this.txtCertificateName.TabIndex = 77;
+            this.txtCertificateName.TextChanged += new System.EventHandler(this.txtCertificateName_TextChanged);
             // 
             // groupBox1
             // 
@@ -900,6 +1032,7 @@
             this.back_btn.TabIndex = 2;
             this.back_btn.Text = "&Back";
             this.back_btn.UseVisualStyleBackColor = false;
+            this.back_btn.Click += new System.EventHandler(this.back_btn_Click);
             // 
             // generate_btn
             // 
@@ -922,142 +1055,10 @@
             this.title.ForeColor = System.Drawing.SystemColors.InactiveBorder;
             this.title.Location = new System.Drawing.Point(228, 52);
             this.title.Name = "title";
-            this.title.Size = new System.Drawing.Size(597, 39);
+            this.title.Size = new System.Drawing.Size(589, 38);
             this.title.TabIndex = 0;
             this.title.Text = "CURRICULUM VITAE INPUT FORM";
             this.title.Click += new System.EventHandler(this.title_Click);
-            // 
-            // txtCertificateName
-            // 
-            this.txtCertificateName.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.txtCertificateName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtCertificateName.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtCertificateName.Location = new System.Drawing.Point(45, 1039);
-            this.txtCertificateName.Multiline = true;
-            this.txtCertificateName.Name = "txtCertificateName";
-            this.txtCertificateName.Size = new System.Drawing.Size(461, 33);
-            this.txtCertificateName.TabIndex = 77;
-            this.txtCertificateName.TextChanged += new System.EventHandler(this.txtCertificateName_TextChanged);
-            // 
-            // txtDescription
-            // 
-            this.txtDescription.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.txtDescription.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtDescription.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDescription.Location = new System.Drawing.Point(45, 1109);
-            this.txtDescription.Multiline = true;
-            this.txtDescription.Name = "txtDescription";
-            this.txtDescription.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.txtDescription.Size = new System.Drawing.Size(483, 34);
-            this.txtDescription.TabIndex = 78;
-            this.txtDescription.TextChanged += new System.EventHandler(this.txtDescription_TextChanged);
-            // 
-            // txtIssuingOrg
-            // 
-            this.txtIssuingOrg.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.txtIssuingOrg.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtIssuingOrg.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtIssuingOrg.Location = new System.Drawing.Point(45, 1184);
-            this.txtIssuingOrg.Multiline = true;
-            this.txtIssuingOrg.Name = "txtIssuingOrg";
-            this.txtIssuingOrg.Size = new System.Drawing.Size(461, 33);
-            this.txtIssuingOrg.TabIndex = 79;
-            this.txtIssuingOrg.TextChanged += new System.EventHandler(this.txtIssuingOrg_TextChanged);
-            // 
-            // btnAddCertification
-            // 
-            this.btnAddCertification.BackColor = System.Drawing.Color.Gainsboro;
-            this.btnAddCertification.Font = new System.Drawing.Font("Lucida Sans Typewriter", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAddCertification.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnAddCertification.Location = new System.Drawing.Point(393, 1255);
-            this.btnAddCertification.Name = "btnAddCertification";
-            this.btnAddCertification.Size = new System.Drawing.Size(113, 33);
-            this.btnAddCertification.TabIndex = 81;
-            this.btnAddCertification.Text = "Add More";
-            this.btnAddCertification.UseVisualStyleBackColor = false;
-            this.btnAddCertification.Click += new System.EventHandler(this.btnAddCertification_Click);
-            // 
-            // listViewCertifications
-            // 
-            this.listViewCertifications.FullRowSelect = true;
-            this.listViewCertifications.GridLines = true;
-            this.listViewCertifications.HideSelection = false;
-            this.listViewCertifications.Location = new System.Drawing.Point(555, 1017);
-            this.listViewCertifications.Name = "listViewCertifications";
-            this.listViewCertifications.Size = new System.Drawing.Size(415, 264);
-            this.listViewCertifications.TabIndex = 83;
-            this.listViewCertifications.UseCompatibleStateImageBehavior = false;
-            this.listViewCertifications.View = System.Windows.Forms.View.Details;
-            // 
-            // dtpDateIssue
-            // 
-            this.dtpDateIssue.Location = new System.Drawing.Point(45, 1259);
-            this.dtpDateIssue.Name = "dtpDateIssue";
-            this.dtpDateIssue.Size = new System.Drawing.Size(200, 22);
-            this.dtpDateIssue.TabIndex = 84;
-            // 
-            // btnAddWorkEx
-            // 
-            this.btnAddWorkEx.BackColor = System.Drawing.Color.Gainsboro;
-            this.btnAddWorkEx.Font = new System.Drawing.Font("Lucida Sans Typewriter", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAddWorkEx.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnAddWorkEx.Location = new System.Drawing.Point(393, 1696);
-            this.btnAddWorkEx.Name = "btnAddWorkEx";
-            this.btnAddWorkEx.Size = new System.Drawing.Size(113, 33);
-            this.btnAddWorkEx.TabIndex = 85;
-            this.btnAddWorkEx.Text = "Add More";
-            this.btnAddWorkEx.UseVisualStyleBackColor = false;
-            this.btnAddWorkEx.Click += new System.EventHandler(this.btnAddWorkEx_Click);
-            // 
-            // txtCompanyName
-            // 
-            this.txtCompanyName.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.txtCompanyName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtCompanyName.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtCompanyName.Location = new System.Drawing.Point(49, 1396);
-            this.txtCompanyName.Multiline = true;
-            this.txtCompanyName.Name = "txtCompanyName";
-            this.txtCompanyName.Size = new System.Drawing.Size(442, 33);
-            this.txtCompanyName.TabIndex = 86;
-            this.txtCompanyName.TextChanged += new System.EventHandler(this.txtCompanyName_TextChanged);
-            // 
-            // txtJobTitle
-            // 
-            this.txtJobTitle.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.txtJobTitle.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtJobTitle.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtJobTitle.Location = new System.Drawing.Point(49, 1472);
-            this.txtJobTitle.Multiline = true;
-            this.txtJobTitle.Name = "txtJobTitle";
-            this.txtJobTitle.Size = new System.Drawing.Size(442, 33);
-            this.txtJobTitle.TabIndex = 87;
-            this.txtJobTitle.TextChanged += new System.EventHandler(this.txtJobTitle_TextChanged);
-            // 
-            // txtJobDescription
-            // 
-            this.txtJobDescription.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.txtJobDescription.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtJobDescription.Font = new System.Drawing.Font("Lucida Sans", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtJobDescription.Location = new System.Drawing.Point(50, 1552);
-            this.txtJobDescription.Multiline = true;
-            this.txtJobDescription.Name = "txtJobDescription";
-            this.txtJobDescription.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.txtJobDescription.Size = new System.Drawing.Size(441, 138);
-            this.txtJobDescription.TabIndex = 88;
-            this.txtJobDescription.TextChanged += new System.EventHandler(this.txtJobDescription_TextChanged);
-            // 
-            // listViewWorkExperience
-            // 
-            this.listViewWorkExperience.FullRowSelect = true;
-            this.listViewWorkExperience.GridLines = true;
-            this.listViewWorkExperience.HideSelection = false;
-            this.listViewWorkExperience.Location = new System.Drawing.Point(555, 1396);
-            this.listViewWorkExperience.Name = "listViewWorkExperience";
-            this.listViewWorkExperience.Size = new System.Drawing.Size(415, 294);
-            this.listViewWorkExperience.TabIndex = 89;
-            this.listViewWorkExperience.UseCompatibleStateImageBehavior = false;
-            this.listViewWorkExperience.View = System.Windows.Forms.View.Details;
-            this.listViewWorkExperience.SelectedIndexChanged += new System.EventHandler(this.listViewWorkExperience_SelectedIndexChanged);
             // 
             // CV_Input_Form
             // 

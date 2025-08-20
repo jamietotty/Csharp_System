@@ -191,14 +191,14 @@ namespace Activity1_CurriculumVitae
 
         private void generate_btn_Click(object sender, EventArgs e)
         {
-            string JobDescription = txtJobDescription.Text;
-            DagonioJamaeca_CV preview = new DagonioJamaeca_CV(JobDescription);
-            preview.Show();
 
-            this.Hide(); 
-            preview.ShowDialog(); 
-            this.Show(); 
+        }
 
+        private void back_btn_Click(object sender, EventArgs e)
+        {
+            Menu Menu = new Menu();
+            Menu.Show();
+            this.Hide();
         }
     }
 }
